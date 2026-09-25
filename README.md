@@ -5,7 +5,7 @@ Medical imaging AI researcher based in San Francisco.
 
 ## Recent Work
 
-- **[mg-public](https://github.com/michaelzenkay/mg-public)** - Multi-task deep learning for 5-year breast cancer risk prediction from screening mammograms. EfficientNet-V2-S backbone, multi-head architecture, exam-level inference, with mean AUC around 0.80 across 1-5 year horizons.
+- **[mg-public](https://github.com/michaelzenkay/mg-public)** - Multi-horizon breast cancer risk prediction from screening mammograms using an EfficientNet-V2-S backbone and exam-level inference. The research study reported mean internal-validation AUC of 0.793 across 1-4 year horizons with patient-separated evaluation. The 5-year output was exploratory.
 - **Breast MRI response prediction** - 3D ResNet for pathological complete response prediction in neoadjuvant chemotherapy cohorts, including I-SPY / ACRIN 6698 and the BMMR2 challenge.
 - **Multimodal fusion** - Imaging plus clinical data integration for cancer outcome prediction, with a focus on robust modeling in small and heterogeneous medical datasets.
 
